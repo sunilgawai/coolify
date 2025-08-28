@@ -5,7 +5,6 @@
 /public/storage
 /storage/*.key
 /vendor
-.env
 .env.backup
 .env.secrets
 .phpunit.result.cache
@@ -16,7 +15,6 @@ npm-debug.log
 yarn-error.log
 /.fleet
 /.idea
-/.vscode
 /.npm
 /.bash_history
 /_data
@@ -37,3 +35,7 @@ scripts/load-test/*
 docker/coolify-realtime/node_modules
 .DS_Store
 CHANGELOG.md
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
